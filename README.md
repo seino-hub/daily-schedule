@@ -5,7 +5,7 @@ A simple CLI tool to manage your daily tasks and schedule.
 ## Features
 
 - Add tasks with a time and title
-- Tasks are automaticaly sorted by time
+- Tasks are automatically sorted by time
 - Mark tasks as completed
 - Friendly greeting based on time of day
 
